@@ -1,4 +1,3 @@
-import React from 'react';
 import './PopularMenu.css';
 
 const menuItems = [
