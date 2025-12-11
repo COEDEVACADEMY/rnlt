@@ -1,0 +1,21 @@
+.introduction-container {
+  padding: 4rem 2rem;
+  background: #f7f7f7;
+  text-align: center;
+}
+
+.introduction-content-wrapper {
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.introduction-container h2 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.introduction-container p {
+  font-size: 1.2rem;
+  color: #333;
+  margin: 0 auto;
+}
